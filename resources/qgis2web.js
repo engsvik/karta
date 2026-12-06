@@ -157,7 +157,7 @@ function personPopupName(feature, layer) {
 
 function popupHeading(feature, layer) {
 	if (/flyttlinjer/i.test(layer.get('popuplayertitle') || '')) {
-    return '';
+    return '<a><b>Flytt</b></a>';
 	}
     var text = document.createElement('span');
     text.textContent = personPopupName(feature, layer) ||
