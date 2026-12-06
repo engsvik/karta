@@ -417,7 +417,7 @@ function onSingleClickFeatures(evt) {
                 }
             }
         }
-    });
+    }, {hitTolerance: 8});
     if (popupText === '<ul>') {
         popupText = '';
     } else {
