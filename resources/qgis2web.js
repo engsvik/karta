@@ -156,6 +156,9 @@ function personPopupName(feature, layer) {
 }
 
 function popupHeading(feature, layer) {
+	if (/flyttlinjer/i.test(layer.get('popuplayertitle') || '')) {
+    return '';
+	}
     var text = document.createElement('span');
     text.textContent = personPopupName(feature, layer) ||
         layer.get('popuplayertitle') || '';
