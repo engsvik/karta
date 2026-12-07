@@ -40,13 +40,13 @@ var style_slaktkartasara_fodelseplatser_3 = function(feature, resolution){
 			redComponent = 210;
 			greenComponent = Math.floor(210 * (1 - (relativeSize - 0.5) / 0.5));
 		}
-		var color = `rgba(${redComponent}, ${greenComponent}, ${blueComponent}, 0.75)`;
+		var color = 'rgba(218, 91, 119, 0.75)';
 		return [
 			new ol.style.Style({
 				image: new ol.style.Circle({
 					radius: radius + 4,
 					fill: new ol.style.Fill({
-						color: `rgba(${redComponent}, ${greenComponent}, ${blueComponent}, 0.3)`
+						color: 'rgba(218, 91, 119, 0.3)'
 					})
 				})
 			}),
