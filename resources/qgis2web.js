@@ -14,11 +14,15 @@ var map = new ol.Map({
 //initial view - epsg:3857 coordinates if not "Match project CRS"
 map.getView().fit(
     ol.proj.transformExtent(
-        [10.9, 55.2, 21.6, 64.5],
+        [10.9, 55.2, 21.6, 63.3],
         'EPSG:4326',
         map.getView().getProjection()
     ),
-    { padding: [20, 20, 20, 20] }
+    {
+        padding: window.innerWidth < 650
+            ? [20, 20, 160, 20]  // mobil
+            : [20, 20, 20, 20]   // dator
+    }
 );
 
 //change cursor
