@@ -31,6 +31,7 @@
         'background:#fff;color:#222;border:1px solid #d5d9db;border-radius:10px;',
         'box-shadow:0 2px 8px #0003;font:14px/1.35 system-ui,sans-serif;}',
         '@supports (bottom:env(safe-area-inset-bottom)){#slakt-tidsfilter{bottom:calc(42px + env(safe-area-inset-bottom));}}',
+        '@media (min-width:650px) and (pointer:fine){#slakt-tidsfilter{bottom:20px;}}',
         '#slakt-tidsfilter .slakt-grenar{display:flex;justify-content:center;gap:8px;margin-bottom:6px;}',
         '#slakt-tidsfilter button{border:2px solid var(--grenfarg);border-radius:7px;min-height:36px;',
         'padding:4px 9px;background:#fff;color:#222;font:inherit;cursor:pointer;}',
