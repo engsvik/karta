@@ -1,1 +1,57 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Antavlor</title>
+  <style>
+    body {
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #f7f6f1;
+      color: #242d32;
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+    .tavlor {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    .tavla {
+      background: white;
+      border-top: 4px solid;
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .sara { border-color: #b8415b; }
+    .yngve { border-color: #365ca9; }
+    h2 { margin-top: 0; }
+    a { color: #23465d; }
+  </style>
+</head>
+<body>
+  <nav><a href="../">← Till släktkartan</a></nav>
 
+  <main>
+    <h1>Antavlor</h1>
+    <div class="tavlor">
+      <section class="tavla sara">
+        <h2>Saras antavla</h2>
+        <a href="./sara.pdf" target="_blank" rel="noopener">
+          Öppna Saras PDF
+        </a>
+      </section>
+
+      <section class="tavla yngve">
+        <h2>Yngves antavla</h2>
+        <a href="./yngve.pdf" target="_blank" rel="noopener">
+          Öppna Yngves PDF
+        </a>
+      </section>
+    </div>
+    <p>PDF:erna öppnas i en ny flik.</p>
+  </main>
+</body>
+</html>
