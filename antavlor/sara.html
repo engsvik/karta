@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Antavla för Sara Brita Kristina Olsson Johansson</title>
+<style>
+  * { box-sizing: border-box }
+  :root { --accent: #9c3550; --tint: #f6e8ed; --ink: #263238; --muted: #4a5961; --border: #d7dcd9 }
+  body { margin: 0; background: #f7f6f1; color: var(--ink); font: 1rem/1.5 system-ui,sans-serif }
+  main { max-width: 100rem; margin: auto; padding: 1rem clamp(.8rem, 3vw, 2.5rem) 2rem }
+  nav { display:flex; flex-wrap:wrap; gap:.3rem 1.15rem; align-items:center; padding-bottom:.75rem; border-bottom:1px solid var(--border) }
+  a { color:var(--accent); text-underline-offset:.18em }
+  a:focus-visible, .visning:focus-visible { outline:3px solid var(--accent); outline-offset:3px }
+  .eyebrow { margin:1.35rem 0 .2rem; color:var(--accent); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:.85rem }
+  h1 { margin:0; line-height:1.12; font-size:clamp(1.7rem, 5vw, 3rem) }
+  .intro { margin:.6rem 0 .9rem; color:var(--muted) }
+  .controls { display:flex; flex-wrap:wrap; gap:.45rem; align-items:center; margin:0 0 .75rem }
+  .controls input { position:absolute; opacity:0 }
+  .visning { border:1px solid var(--accent); color:var(--accent); cursor:pointer; padding:.45rem .8rem; border-radius:.45rem; min-height:2.6rem; font-weight:650 }
+  #tavla-val:checked ~ label[for=tavla-val], #lista-val:checked ~ label[for=lista-val] { background:var(--accent); color:white }
+  #tavla-val:focus-visible ~ label[for=tavla-val], #lista-val:focus-visible ~ label[for=lista-val] { outline:3px solid var(--accent); outline-offset:3px }
+  #visningar:has(#lista-val:checked) .diagram, #visningar:has(#tavla-val:checked) .lista { display:none }
+  .diagram { border:1px solid var(--border); border-radius:.65rem; background:white }
+  .pan { overflow-x:auto; padding:.3rem; scrollbar-color:var(--accent) #eeefe9 }
+  .pan:focus-visible { outline:3px solid var(--accent); outline-offset:-3px }
+  svg { display:block; width:100%; min-width:1180px; height:auto; font-family:Arial, sans-serif }
+  svg a { fill:var(--accent); text-decoration:underline }
+  svg a:focus text, svg a:hover text { fill:#152e43; stroke:#e9df9d; stroke-width:2px; paint-order:stroke }
+  .tips { color:var(--muted); font-size:.87rem; margin:.4rem .8rem .7rem }
+  .generation { margin:1rem 0 1.4rem }
+  .generation h2 { font-size:1.15rem; margin:0 0 .6rem }
+  .personkort { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 16rem),1fr)); gap:.7rem; list-style:none; padding:0; margin:0 }
+  .personkort li { background:white; border:1px solid var(--border); border-top:3px solid var(--accent); border-radius:.5rem; padding:.75rem .85rem }
+  .personkort p { margin:.1rem 0; overflow-wrap:anywhere; color:var(--muted) }
+  .personkort .namn { margin:.55rem 0 .12rem; font-size:1.04rem; line-height:1.3; color:var(--ink) }
+  .personkort .namn:first-child { margin-top:0 }
+  .personkort .vigsel { margin:.5rem 0; padding:.32rem 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border) }
+  .legend { font-size:.88rem; color:var(--muted); margin:.7rem 0 0 }
+  @media (max-width: 600px) { main { padding-top:.7rem } }
+  @media print {
+    body { background:white }
+    main { padding:0 }
+    nav,.controls,.tips,.intro,.eyebrow,.legend { display:none!important }
+    h1 { font-size:18pt; margin:.15cm 0 .35cm }
+    #visningar .diagram { display:block!important; border:0 }
+    #visningar .lista { display:none!important }
+    .pan { overflow:visible; padding:0 }
+    svg { min-width:0 }
+    @page { size:A4 landscape; margin:8mm }
+  }
+</style>
+</head>
+<body>
+<main>
+  <nav aria-label="Navigering">
+    <a href="./">Antavlor</a>
+    <a href="../">Till släktkartan</a>
+    <a href="./sara.pdf" target="_blank" rel="noopener">Öppna PDF</a>
+  </nav>
+  <p class="eyebrow">Släktkartan · Antavla</p>
+  <h1>Sara Brita Kristina Olsson Johansson</h1>
+  <p class="intro">Fem generationer. Länkade datum öppnar källan i en ny flik.</p>
+  <div id="visningar">
+    <div class="controls" role="group" aria-label="Välj visning">
+      <input type="radio" name="vy" id="tavla-val" checked>
+      <label class="visning" for="tavla-val">Tavla</label>
+      <input type="radio" name="vy" id="lista-val">
+      <label class="visning" for="lista-val">Listvy</label>
+    </div>
+    <section class="diagram" aria-label="Grafisk antavla">
+      <div class="pan" tabindex="0" aria-label="Antavla. Rulla i sidled för att se hela tavlan.">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="6 20.25 829.888 533.25" aria-label="Antavla för Sara Brita Kristina Olsson Johansson" xml:space="preserve">
+<g aria-hidden="true" fill="none" stroke="#718590" stroke-width=".76">
+<path d="M 27 122.25 L 26.787 182.25"/>
+<path d="M 199.122 122.445 L 199.287 210.012"/>
+<path d="M 404.696 122.571 L 404.554 210.02"/>
+<path d="M 400.805 210 L 404.555 210"/>
+<path d="M 437.53 122.187 L 437.318 182.234"/>
+<path d="M 437.333 182.25 L 441.083 182.25"/>
+<path d="M 609.662 122.378 L 609.875 210.016"/>
+<path d="M 606.083 210 L 609.833 210"/>
+<path d="M 642.847 122.187 L 642.611 182.234"/>
+<path d="M 642.611 182.25 L 646.361 182.25"/>
+<path d="M 815.382 122.378 L 815.122 209.992"/>
+<path d="M 811.361 210 L 815.111 210"/>
+<path d="M 113.027 242.25 L 113.027 302.156"/>
+<path d="M 112.706 302.25 L 133.163 302.25"/>
+<path d="M 318.305 242.25 L 318.305 329.722"/>
+<path d="M 298.165 330 L 318.48 330"/>
+<path d="M 523.583 242.25 L 523.583 302.156"/>
+<path d="M 523.312 302.25 L 543.721 302.25"/>
+<path d="M 728.861 242.25 L 728.861 330.219"/>
+<path d="M 708.722 330 L 729.131 330"/>
+<path d="M 215.666 362.25 L 215.666 406.872"/>
+<path d="M 215.683 406.5 L 338.446 406.5"/>
+<path d="M 626.222 362.25 L 626.222 433.943"/>
+<path d="M 503.444 434.25 L 626.349 434.25"/>
+<path d="M 420.944 466.5 L 420.944 475.5"/>
+<path d="M 26.778 182.254 L 30.534 182.254"/>
+<path d="M 195.527 210 L 199.283 210"/>
+<path d="M 26.777 122.25 L 61.714 122.25"/>
+<path d="M 61.707 118.5 L 61.707 122.091"/>
+<path d="M 164.346 118.5 L 164.37 122.445"/>
+<path d="M 164.346 122.25 L 199.283 122.25"/>
+<path d="M 232.269 122.438 L 232.057 182.438"/>
+<path d="M 231.795 182.811 L 235.551 182.811"/>
+<path d="M 232.054 122.067 L 266.991 122.067"/>
+<path d="M 266.986 118.654 L 266.986 122.244"/>
+<path d="M 369.633 118.966 L 369.657 122.91"/>
+<path d="M 369.633 122.716 L 404.57 122.716"/>
+<path d="M 437.329 121.912 L 472.266 121.912"/>
+<path d="M 472.261 118.499 L 472.261 122.09"/>
+<path d="M 574.915 118.965 L 574.939 122.909"/>
+<path d="M 574.915 122.715 L 609.852 122.715"/>
+<path d="M 642.61 122.072 L 677.547 122.072"/>
+<path d="M 677.542 118.658 L 677.542 122.249"/>
+<path d="M 780.143 118.966 L 780.167 122.91"/>
+<path d="M 780.143 122.716 L 815.08 122.716"/>
+</g>
+<rect aria-hidden="true" x="12" y="26.25" width="99.414" height="92.25" rx="3" fill="#f6f7f7" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="114.639" y="26.25" width="99.425" height="92.244" rx="3" fill="#f6f7f7" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="217.278" y="26.25" width="99.425" height="92.244" rx="3" fill="#f6f7f7" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="319.917" y="26.25" width="99.414" height="92.25" rx="3" fill="#f6f7f7" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="422.556" y="26.25" width="99.425" height="92.244" rx="3" fill="#f6f7f7" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="525.195" y="26.25" width="99.414" height="92.25" rx="3" fill="#f6f7f7" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="627.835" y="26.25" width="99.414" height="92.25" rx="3" fill="#f6f7f7" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="730.474" y="26.25" width="99.414" height="92.25" rx="3" fill="#f6f7f7" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="30.527" y="150" width="165" height="92.25" rx="3" fill="#f2f5f5" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="235.805" y="150" width="165" height="92.244" rx="3" fill="#f2f5f5" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="441.083" y="150" width="165" height="92.25" rx="3" fill="#f2f5f5" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="646.361" y="150" width="165" height="92.25" rx="3" fill="#f2f5f5" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="133.166" y="270" width="165" height="92.25" rx="3" fill="#eef3f3" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="543.722" y="270" width="165" height="92.25" rx="3" fill="#eef3f3" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="338.444" y="374.25" width="165" height="92.25" rx="3" fill="#eaf1f1" stroke="#98aab1" stroke-width=".7"/>
+<rect aria-hidden="true" x="293.444" y="475.5" width="254.999" height="72" rx="3" fill="#f6e8ed" stroke="#98aab1" stroke-width=".7"/>
+<text x="349.215" y="504.63" font-size="8" textLength="143.456" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Sara Brita Kristina Olsson Johansson</text>
+<text x="345.732" y="519.285" font-size="6" textLength="150.342" lengthAdjust="spacingAndGlyphs" fill="#263238">Sandgårdsborg, Sandby socken, Möckleby härad, Öland</text>
+<text x="401.359" y="526.785" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/00008291_00046" target="_blank" rel="noopener" aria-label="Född [1923-06-15] Sara Brita Kristina Olsson Johansson – öppnar källan i ny flik"><text x="403.693" y="526.785" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1923-06-15]</text></a>
+<text x="400.357" y="534.285" font-size="6" textLength="38.845" lengthAdjust="spacingAndGlyphs" fill="#263238">† [2017-03-15]</text>
+<text x="364.584" y="384.66" font-size="6" textLength="112.662" lengthAdjust="spacingAndGlyphs" fill="#263238">Dal (Nyadal), Nora socken, Ångermanland</text>
+<text x="401.359" y="392.16" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0017350_00256#?xywh=458%2C1627%2C1689%2C2736&amp;cv=255&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0017350%2Frange%2Fr1-1-32" target="_blank" rel="noopener" aria-label="Född [1892-09-12] Johannes Olsson – öppnar källan i ny flik"><text x="403.693" y="392.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1892-09-12]</text></a>
+<text x="400.357" y="399.66" font-size="6" textLength="38.845" lengthAdjust="spacingAndGlyphs" fill="#263238">† [1970-12-13]</text>
+<text x="387.635" y="408.555" font-size="8" textLength="66.616" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Johannes Olsson</text>
+<text x="399.002" y="422.535" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/00008276_00032" target="_blank" rel="noopener" aria-label="Vigd [1920-12-20] – öppnar källan i ny flik"><text x="405.194" y="422.535" font-size="6" textLength="34.008" lengthAdjust="spacingAndGlyphs">[1920-12-20]</text></a>
+<text x="369.202" y="437.955" font-size="8" textLength="103.464" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Elsa Frida Emilia Engström</text>
+<text x="356.968" y="445.41" font-size="6" textLength="127.878" lengthAdjust="spacingAndGlyphs" fill="#263238">Gårdby, Gårdby socken, Möckleby härad, Öland</text>
+<text x="401.359" y="452.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0009827_00065" target="_blank" rel="noopener" aria-label="Född [1892-11-29] Elsa Frida Emilia Engström – öppnar källan i ny flik"><text x="403.693" y="452.91" font-size="6" textLength="35.065" lengthAdjust="spacingAndGlyphs"> [1892-11-29]</text></a>
+<text x="400.357" y="460.41" font-size="6" textLength="38.845" lengthAdjust="spacingAndGlyphs" fill="#263238">† [1967-02-12]</text>
+<text x="172.312" y="280.41" font-size="6" textLength="86.652" lengthAdjust="spacingAndGlyphs" fill="#263238">Gruvriset, Boda socken, Dalarna</text>
+<text x="196.081" y="287.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0012240_00115#?xywh=623%2C2636%2C1494%2C2420&amp;cv=114&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012240%2Frange%2Fr1-1-29" target="_blank" rel="noopener" aria-label="Född [1848-05-17] Olof Olsson Glad – öppnar källan i ny flik"><text x="198.415" y="287.91" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1848-05-17]</text></a>
+<text x="195.079" y="295.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/00102133_00004#?xywh=165%2C1380%2C1710%2C2770&amp;cv=3" target="_blank" rel="noopener" aria-label="Död [1924-01-13] Olof Olsson Glad – öppnar källan i ny flik"><text x="198.415" y="295.41" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1924-01-13]</text></a>
+<text x="183.028" y="304.305" font-size="8" textLength="65.256" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Olof Olsson Glad</text>
+<text x="193.724" y="318.285" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0016317_00018" target="_blank" rel="noopener" aria-label="Vigd [1873-04-26] – öppnar källan i ny flik"><text x="199.916" y="318.285" font-size="6" textLength="34.008" lengthAdjust="spacingAndGlyphs">[1873-04-26]</text></a>
+<text x="177.697" y="333.705" font-size="8" textLength="75.936" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Brita Olsdotter Glad</text>
+<text x="170.307" y="341.16" font-size="6" textLength="90.666" lengthAdjust="spacingAndGlyphs" fill="#263238">Kärvsåsen, Boda socken, Dalarna</text>
+<text x="196.081" y="348.66" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0012240_00121#?xywh=3306%2C-407%2C1490%2C2414&amp;cv=120&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012240%2Frange%2Fr1-1-31" target="_blank" rel="noopener" aria-label="Född [1850-01-12] Brita Olsdotter Glad – öppnar källan i ny flik"><text x="198.415" y="348.66" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1850-01-12]</text></a>
+<text x="195.079" y="356.16" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/00023905_00010" target="_blank" rel="noopener" aria-label="Död [1901-04-16] Brita Olsdotter Glad – öppnar källan i ny flik"><text x="198.415" y="356.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1901-04-16]</text></a>
+<text x="562.247" y="280.41" font-size="6" textLength="127.878" lengthAdjust="spacingAndGlyphs" fill="#263238">Gårdby, Gårdby socken, Möckleby härad, Öland</text>
+<text x="606.637" y="287.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0009827_00007#?xywh=328%2C315%2C1221%2C1979&amp;cv=6&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0009827%2Frange%2Fr1-2-2" target="_blank" rel="noopener" aria-label="Född [1862-03-20] Johan Emil Engström – öppnar källan i ny flik"><text x="608.971" y="287.91" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1862-03-20]</text></a>
+<text x="605.635" y="295.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0040740_00341" target="_blank" rel="noopener" aria-label="Död [1939-05-25] Johan Emil Engström – öppnar källan i ny flik"><text x="608.971" y="295.41" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1939-05-25]</text></a>
+<text x="585.145" y="304.305" font-size="8" textLength="82.144" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Johan Emil Engström</text>
+<text x="604.28" y="318.285" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0009008_00033" target="_blank" rel="noopener" aria-label="Vigd [1888-11-14] – öppnar källan i ny flik"><text x="610.472" y="318.285" font-size="6" textLength="33.564" lengthAdjust="spacingAndGlyphs">[1888-11-14]</text></a>
+<text x="565.536" y="333.705" font-size="8" textLength="121.384" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Mathilda Christina Andersdotter</text>
+<text x="554.405" y="341.16" font-size="6" textLength="143.55" lengthAdjust="spacingAndGlyphs" fill="#263238">Södra Näsby, Sandby socken, Möckleby härad, Öland</text>
+<text x="606.637" y="348.66" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0009002_00012#?xywh=421%2C1599%2C1652%2C2676&amp;cv=11&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0009002%2Frange%2Fr1-2-5" target="_blank" rel="noopener" aria-label="Född [1865-07-14] Mathilda Christina Andersdotter – öppnar källan i ny flik"><text x="608.971" y="348.66" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1865-07-14]</text></a>
+<text x="605.635" y="356.16" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0032621_00993" target="_blank" rel="noopener" aria-label="Död [1933-02-15] Mathilda Christina Andersdotter – öppnar källan i ny flik"><text x="608.971" y="356.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1933-02-15]</text></a>
+<text x="69.673" y="160.41" font-size="6" textLength="86.652" lengthAdjust="spacingAndGlyphs" fill="#263238">Gruvriset, Boda socken, Dalarna</text>
+<text x="93.442" y="167.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0012239_00149#?xywh=2881%2C-875%2C2254%2C3651&amp;cv=148&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012239%2Frange%2Fr1-1-46" target="_blank" rel="noopener" aria-label="Född [1816-03-01] Högsmyr Olof Larsson – öppnar källan i ny flik"><text x="95.776" y="167.91" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1816-03-01]</text></a>
+<text x="92.44" y="175.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/00198849_00090#?xywh=52%2C-359%2C2066%2C3347&amp;cv=89&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!00198849%2Frange%2Fr1-1-6" target="_blank" rel="noopener" aria-label="Död [1899-11-02] Högsmyr Olof Larsson – öppnar källan i ny flik"><text x="95.776" y="175.41" font-size="6" textLength="35.065" lengthAdjust="spacingAndGlyphs"> [1899-11-02]</text></a>
+<text x="69.95" y="184.305" font-size="8" textLength="86.16" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Högsmyr Olof Larsson</text>
+<text x="91.085" y="198.285" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0013676_00262#?xywh=3353%2C1205%2C2448%2C3966&amp;cv=261&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013676%2Frange%2Fr1-1-18" target="_blank" rel="noopener" aria-label="Vigd [1845-11-08] – öppnar källan i ny flik"><text x="97.277" y="198.285" font-size="6" textLength="33.564" lengthAdjust="spacingAndGlyphs">[1845-11-08]</text></a>
+<text x="48.851" y="213.705" font-size="8" textLength="128.376" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Maggas Brita Carlsdotter Larsson</text>
+<text x="66.672" y="221.16" font-size="6" textLength="92.652" lengthAdjust="spacingAndGlyphs" fill="#263238">Bingsjön, Rättviks socken, Dalarna</text>
+<text x="93.442" y="228.66" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0013667_00192" target="_blank" rel="noopener" aria-label="Född [1821-12-26] Maggas Brita Carlsdotter Larsson – öppnar källan i ny flik"><text x="95.776" y="228.66" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1821-12-26]</text></a>
+<text x="92.44" y="236.16" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/F0014302_00104" target="_blank" rel="noopener" aria-label="Död [1908-02-22] Maggas Brita Carlsdotter Larsson – öppnar källan i ny flik"><text x="95.776" y="236.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1908-02-22]</text></a>
+<text x="272.946" y="160.41" font-size="6" textLength="90.666" lengthAdjust="spacingAndGlyphs" fill="#263238">Kärvsåsen, Boda socken, Dalarna</text>
+<text x="298.72" y="167.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0012239_00126#?xywh=423%2C1928%2C1899%2C3077&amp;cv=125&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012239%2Frange%2Fr1-1-39" target="_blank" rel="noopener" aria-label="Född [1808-11-07] Olof Olsson Glad – öppnar källan i ny flik"><text x="301.054" y="167.91" font-size="6" textLength="35.065" lengthAdjust="spacingAndGlyphs"> [1808-11-07]</text></a>
+<text x="297.718" y="175.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0016319_00037#?xywh=147%2C-243%2C2109%2C3416&amp;cv=36&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0016319%2Frange%2Fr1-1-8" target="_blank" rel="noopener" aria-label="Död [1875-02-11] Olof Olsson Glad – öppnar källan i ny flik"><text x="301.054" y="175.41" font-size="6" textLength="35.065" lengthAdjust="spacingAndGlyphs"> [1875-02-11]</text></a>
+<text x="285.667" y="184.305" font-size="8" textLength="65.256" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Olof Olsson Glad</text>
+<text x="296.363" y="198.285" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0013677_00032#?xywh=547%2C2270%2C2024%2C3279&amp;cv=31&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013677%2Frange%2Fr1-1-7" target="_blank" rel="noopener" aria-label="Vigd [1847-04-18] – öppnar källan i ny flik"><text x="302.555" y="198.285" font-size="6" textLength="34.008" lengthAdjust="spacingAndGlyphs">[1847-04-18]</text></a>
+<text x="280.486" y="213.705" font-size="8" textLength="75.648" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Lisbet Andersdotter</text>
+<text x="272.946" y="221.16" font-size="6" textLength="90.666" lengthAdjust="spacingAndGlyphs" fill="#263238">Kärvsåsen, Boda socken, Dalarna</text>
+<text x="298.72" y="228.66" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0012240_00025#?xywh=285%2C1361%2C2658%2C4305&amp;cv=24&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012240%2Frange%2Fr1-1-4" target="_blank" rel="noopener" aria-label="Född [1823-11-05] Lisbet Andersdotter – öppnar källan i ny flik"><text x="301.054" y="228.66" font-size="6" textLength="35.065" lengthAdjust="spacingAndGlyphs"> [1823-11-05]</text></a>
+<text x="297.718" y="236.16" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0016319_00027#?xywh=93%2C497%2C2645%2C4285&amp;cv=26&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0016319%2Frange%2Fr1-1-6" target="_blank" rel="noopener" aria-label="Död [1873-04-18] Lisbet Andersdotter – öppnar källan i ny flik"><text x="301.054" y="236.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1873-04-18]</text></a>
+<text x="459.608" y="160.41" font-size="6" textLength="127.878" lengthAdjust="spacingAndGlyphs" fill="#263238">Gårdby, Gårdby socken, Möckleby härad, Öland</text>
+<text x="503.998" y="167.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0027173_00043#?xywh=526%2C323%2C1816%2C2941&amp;cv=42&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027173%2Frange%2Fr1-2-28" target="_blank" rel="noopener" aria-label="Född [1815-05-05] Lars Engström – öppnar källan i ny flik"><text x="506.332" y="167.91" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1815-05-05]</text></a>
+<text x="502.996" y="175.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/00008278_00006" target="_blank" rel="noopener" aria-label="Död [1895-10-13] Lars Engström – öppnar källan i ny flik"><text x="506.332" y="175.41" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1895-10-13]</text></a>
+<text x="495.382" y="184.305" font-size="8" textLength="56.408" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Lars Engström</text>
+<text x="501.641" y="198.285" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0009008_00042" target="_blank" rel="noopener" aria-label="Vigd [1861-12-04] – öppnar källan i ny flik"><text x="507.833" y="198.285" font-size="6" textLength="34.008" lengthAdjust="spacingAndGlyphs">[1861-12-04]</text></a>
+<text x="456.559" y="213.705" font-size="8" textLength="134.048" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Carolina Wilhelmina Samuelsdotter</text>
+<text x="454.705" y="221.16" font-size="6" textLength="137.67" lengthAdjust="spacingAndGlyphs" fill="#263238">Bogård, Hults socken, Vedbo härad, Jönköpings län</text>
+<text x="503.998" y="228.66" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0021812_00180#?xywh=824%2C2482%2C2026%2C3282&amp;cv=179&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0021812%2Frange%2Fr2-2-74" target="_blank" rel="noopener" aria-label="Född [1837-01-17] Carolina Wilhelmina Samuelsdotter – öppnar källan i ny flik"><text x="506.332" y="228.66" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1837-01-17]</text></a>
+<text x="502.996" y="236.16" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/00008278_00031" target="_blank" rel="noopener" aria-label="Död [1918-03-30] Carolina Wilhelmina Samuelsdotter – öppnar källan i ny flik"><text x="506.332" y="236.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1918-03-30]</text></a>
+<text x="660.712" y="160.41" font-size="6" textLength="136.2" lengthAdjust="spacingAndGlyphs" fill="#263238">Stora Brunnby, Stenåsa sn, Möckleby härad, Öland</text>
+<text x="709.276" y="167.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0027389_00257#?xywh=685%2C-72%2C2689%2C4356&amp;cv=256&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027389%2Frange%2Fr2-2-52" target="_blank" rel="noopener" aria-label="Född [1828-01-11] Anders Peter Larsson – öppnar källan i ny flik"><text x="711.61" y="167.91" font-size="6" textLength="35.065" lengthAdjust="spacingAndGlyphs"> [1828-01-11]</text></a>
+<text x="708.274" y="175.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0009002_00135" target="_blank" rel="noopener" aria-label="Död [1889-04-25] Anders Peter Larsson – öppnar källan i ny flik"><text x="711.61" y="175.41" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1889-04-25]</text></a>
+<text x="687.332" y="184.305" font-size="8" textLength="83.072" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Anders Peter Larsson</text>
+<text x="706.919" y="198.285" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0028604_00040#?xywh=248%2C2320%2C1756%2C2845&amp;cv=39&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028604%2Frange%2Fr2-3-5" target="_blank" rel="noopener" aria-label="Vigd [1854-01-13] – öppnar källan i ny flik"><text x="713.111" y="198.285" font-size="6" textLength="34.008" lengthAdjust="spacingAndGlyphs">[1854-01-13]</text></a>
+<text x="676.241" y="213.705" font-size="8" textLength="105.232" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Johanna Sophia Jönsdotter</text>
+<text x="661.38" y="221.16" font-size="6" textLength="134.88" lengthAdjust="spacingAndGlyphs" fill="#263238">Södra Näsby, Sandby socken, Möckleby hd, Öland</text>
+<text x="709.276" y="228.66" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0028603_00031#?xywh=3225%2C2099%2C1897%2C3074&amp;cv=30&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028603%2Frange%2Fr1-2-14" target="_blank" rel="noopener" aria-label="Född [1835-05-13] Johanna Sophia Jönsdotter – öppnar källan i ny flik"><text x="711.61" y="228.66" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1835-05-13]</text></a>
+<text x="708.274" y="236.16" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0009002_00137" target="_blank" rel="noopener" aria-label="Död [1890-01-10] Johanna Sophia Jönsdotter – öppnar källan i ny flik"><text x="711.61" y="236.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1890-01-10]</text></a>
+<text x="29.853" y="36.66" font-size="6" textLength="63.66" lengthAdjust="spacingAndGlyphs" fill="#263238">Boda, Boda sn, Dalarna</text>
+<text x="42.122" y="44.16" font-size="6" textLength="20.503" lengthAdjust="spacingAndGlyphs" fill="#263238">* [1782]</text>
+<text x="41.12" y="51.66" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0013692_00028#?xywh=3094%2C2003%2C2094%2C3393&amp;cv=27&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013692%2Frange%2Fr1-1-3" target="_blank" rel="noopener" aria-label="Död [1843-05-06] Jones Lars Larsson – öppnar källan i ny flik"><text x="44.456" y="51.66" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1843-05-06]</text></a>
+<text x="23.951" y="60.555" font-size="8" textLength="75.52" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Jones Lars Larsson</text>
+<text x="39.765" y="74.535" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0013674_00091#?xywh=275%2C-357%2C2408%2C3901&amp;cv=90&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013674%2Frange%2Fr1-1-35" target="_blank" rel="noopener" aria-label="Vigd [1809-04-03] – öppnar källan i ny flik"><text x="45.957" y="74.535" font-size="6" textLength="34.008" lengthAdjust="spacingAndGlyphs">[1809-04-03]</text></a>
+<text x="20.779" y="89.955" font-size="8" textLength="81.872" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Kjerstin Andersdotter</text>
+<text x="20.851" y="97.41" font-size="6" textLength="81.654" lengthAdjust="spacingAndGlyphs" fill="#263238">Silverberget, Boda sn, Dalarna</text>
+<text x="42.122" y="104.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0012239_00071#?xywh=3064%2C2914%2C1364%2C2209&amp;cv=70&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012239%2Frange%2Fr1-1-21" target="_blank" rel="noopener" aria-label="Född [1791-05-23] Kjerstin Andersdotter – öppnar källan i ny flik"><text x="44.456" y="104.91" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1791-05-23]</text></a>
+<text x="41.12" y="112.41" font-size="6" textLength="38.845" lengthAdjust="spacingAndGlyphs" fill="#263238">† [1817-10-14]</text>
+<text x="122.661" y="36.66" font-size="6" textLength="83.316" lengthAdjust="spacingAndGlyphs" fill="#263238">Gärdebyn, Rättviks sn, Dalarna</text>
+<text x="144.761" y="44.16" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0013666_00159#?xywh=423%2C1259%2C2226%2C3607&amp;cv=158&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013666%2Frange%2Fr1-1-22" target="_blank" rel="noopener" aria-label="Född [1796-10-30] Maggas Carl Carlsson – öppnar källan i ny flik"><text x="147.095" y="44.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1796-10-30]</text></a>
+<text x="143.759" y="51.66" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0013690_00181#?xywh=376%2C2180%2C2645%2C4285&amp;cv=180&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013690%2Frange%2Fr2-1-19" target="_blank" rel="noopener" aria-label="Död [1838-08-11] Maggas Carl Carlsson – öppnar källan i ny flik"><text x="147.095" y="51.66" font-size="6" textLength="35.065" lengthAdjust="spacingAndGlyphs"> [1838-08-11]</text></a>
+<text x="122.374" y="60.555" font-size="8" textLength="83.96" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Maggas Carl Carlsson</text>
+<text x="142.404" y="74.535" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0013675_00091#?xywh=3017%2C30%2C1540%2C2495&amp;cv=90&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013675%2Frange%2Fr1-1-9" target="_blank" rel="noopener" aria-label="Vigd [1821-04-01] – öppnar källan i ny flik"><text x="148.596" y="74.535" font-size="6" textLength="34.008" lengthAdjust="spacingAndGlyphs">[1821-04-01]</text></a>
+<text x="135.482" y="89.955" font-size="8" textLength="57.736" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Anna Ersdotter</text>
+<text x="124.328" y="97.41" font-size="6" textLength="79.98" lengthAdjust="spacingAndGlyphs" fill="#263238">Bingsjön, Rättviks sn, Dalarna</text>
+<text x="144.761" y="104.91" font-size="6" textLength="37.843" lengthAdjust="spacingAndGlyphs" fill="#263238">* [1790-10-08]</text>
+<text x="143.759" y="112.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0012287_00068#?xywh=359%2C1022%2C1535%2C2487&amp;cv=67&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0012287%2Frange%2Fr1-1-14" target="_blank" rel="noopener" aria-label="Död [1863-07-16] Anna Ersdotter – öppnar källan i ny flik"><text x="147.095" y="112.41" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1863-07-16]</text></a>
+<text x="227.963" y="36.66" font-size="6" textLength="77.994" lengthAdjust="spacingAndGlyphs" fill="#263238">Kärvsåsen, Boda sn, Dalarna</text>
+<text x="247.4" y="44.16" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0012239_00057" target="_blank" rel="noopener" aria-label="Född [1787-11-19] Olof Olsson Sohling – öppnar källan i ny flik"><text x="249.734" y="44.16" font-size="6" textLength="35.065" lengthAdjust="spacingAndGlyphs"> [1787-11-19]</text></a>
+<text x="246.398" y="51.66" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0012287_00017" target="_blank" rel="noopener" aria-label="Död [1853-12-13] Olof Olsson Sohling – öppnar källan i ny flik"><text x="249.734" y="51.66" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1853-12-13]</text></a>
+<text x="228.579" y="60.555" font-size="8" textLength="76.776" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Olof Olsson Sohling</text>
+<text x="245.043" y="74.535" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0013674_00080" target="_blank" rel="noopener" aria-label="Vigd [1806-10-05] – öppnar källan i ny flik"><text x="251.235" y="74.535" font-size="6" textLength="34.008" lengthAdjust="spacingAndGlyphs">[1806-10-05]</text></a>
+<text x="239.009" y="89.955" font-size="8" textLength="55.96" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Brita Olsdotter</text>
+<text x="227.626" y="97.41" font-size="6" textLength="78.666" lengthAdjust="spacingAndGlyphs" fill="#263238">Änderåsen, Boda sn, Dalarna</text>
+<text x="247.4" y="104.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0012239_00022" target="_blank" rel="noopener" aria-label="Född [1776-07-06] Brita Olsdotter – öppnar källan i ny flik"><text x="249.734" y="104.91" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1776-07-06]</text></a>
+<text x="246.398" y="112.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0012287_00012" target="_blank" rel="noopener" aria-label="Död [1852-08-12] Brita Olsdotter – öppnar källan i ny flik"><text x="249.734" y="112.41" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1852-08-12]</text></a>
+<text x="330.602" y="36.66" font-size="6" textLength="77.994" lengthAdjust="spacingAndGlyphs" fill="#263238">Kärvsåsen, Boda sn, Dalarna</text>
+<text x="350.039" y="44.16" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0012239_00028" target="_blank" rel="noopener" aria-label="Född [1778-05-01] Nygårds Anders Ersson – öppnar källan i ny flik"><text x="352.373" y="44.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1778-05-01]</text></a>
+<text x="349.037" y="51.66" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0012287_00016" target="_blank" rel="noopener" aria-label="Död [1853-10-18] Nygårds Anders Ersson – öppnar källan i ny flik"><text x="352.373" y="51.66" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1853-10-18]</text></a>
+<text x="324.247" y="60.555" font-size="8" textLength="90.768" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Nygårds Anders Ersson</text>
+<text x="347.682" y="74.535" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0013674_00088" target="_blank" rel="noopener" aria-label="Vigd [1808-07-03] – öppnar källan i ny flik"><text x="353.874" y="74.535" font-size="6" textLength="34.008" lengthAdjust="spacingAndGlyphs">[1808-07-03]</text></a>
+<text x="337.431" y="89.955" font-size="8" textLength="64.4" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Anna Hansdotter</text>
+<text x="325.934" y="97.41" font-size="6" textLength="87.33" lengthAdjust="spacingAndGlyphs" fill="#263238">Osmundsberg, Boda sn, Dalarna</text>
+<text x="350.039" y="104.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0012239_00046" target="_blank" rel="noopener" aria-label="Född [1784-03-10] Anna Hansdotter – öppnar källan i ny flik"><text x="352.373" y="104.91" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1784-03-10]</text></a>
+<text x="349.037" y="112.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0012287_00011" target="_blank" rel="noopener" aria-label="Död [1852-04-24] Anna Hansdotter – öppnar källan i ny flik"><text x="352.373" y="112.41" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1852-04-24]</text></a>
+<text x="434.468" y="36.66" font-size="6" textLength="75.546" lengthAdjust="spacingAndGlyphs" fill="#263238">Gårdby, Möckleby hd, Öland</text>
+<text x="452.679" y="44.16" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0027172_00161#?xywh=546%2C-1693%2C2648%2C4290&amp;cv=160&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027172%2Frange%2Fr1-2-69" target="_blank" rel="noopener" aria-label="Född [1781-11-16] Olof Larsson – öppnar källan i ny flik"><text x="455.013" y="44.16" font-size="6" textLength="35.065" lengthAdjust="spacingAndGlyphs"> [1781-11-16]</text></a>
+<text x="451.677" y="51.66" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0027173_00114#?xywh=3392%2C-1041%2C2157%2C3495&amp;cv=113&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027173%2Frange%2Fr1-1-8" target="_blank" rel="noopener" aria-label="Död [1818-11-27] Olof Larsson – öppnar källan i ny flik"><text x="455.013" y="51.66" font-size="6" textLength="35.065" lengthAdjust="spacingAndGlyphs"> [1818-11-27]</text></a>
+<text x="447.618" y="60.555" font-size="8" textLength="49.288" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Olof Larsson</text>
+<text x="450.322" y="74.535" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0028350_00247#?xywh=626%2C-695%2C2476%2C4011&amp;cv=246&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028350%2Frange%2Fr1-4-6" target="_blank" rel="noopener" aria-label="Vigd [1808-12-18] – öppnar källan i ny flik"><text x="456.513" y="74.535" font-size="6" textLength="34.008" lengthAdjust="spacingAndGlyphs">[1808-12-18]</text></a>
+<text x="446.064" y="89.955" font-size="8" textLength="52.384" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Elin Olsdotter</text>
+<text x="428.635" y="97.41" font-size="6" textLength="87.21" lengthAdjust="spacingAndGlyphs" fill="#263238">N Möckleby, Möckleby hd, Öland</text>
+<text x="452.679" y="104.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0028349_00207#?xywh=657%2C-261%2C1663%2C2694&amp;cv=206&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028349%2Frange%2Fr1-2-32" target="_blank" rel="noopener" aria-label="Född [1785-08-14] Elin Olsdotter – öppnar källan i ny flik"><text x="455.013" y="104.91" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1785-08-14]</text></a>
+<text x="451.677" y="112.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0010578_00153#?xywh=765%2C1585%2C1638%2C2654&amp;cv=152&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0010578%2Frange%2Fr1-1-2" target="_blank" rel="noopener" aria-label="Död [1862-08-14] Elin Olsdotter – öppnar källan i ny flik"><text x="455.013" y="112.41" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1862-08-14]</text></a>
+<text x="534.877" y="36.66" font-size="6" textLength="79.992" lengthAdjust="spacingAndGlyphs" fill="#263238">Skeppsås, Hults sn, Vedbo hd</text>
+<text x="555.318" y="44.16" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0021812_00087#?xywh=749%2C1472%2C1951%2C1800&amp;cv=86&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0021812%2Frange%2Fr2-2-34" target="_blank" rel="noopener" aria-label="Född [1797-04-17] Samuel Petersson – öppnar källan i ny flik"><text x="557.652" y="44.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1797-04-17]</text></a>
+<text x="554.316" y="51.66" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0008343_00065#?xywh=766%2C149%2C1311%2C2102&amp;cv=64&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0008343%2Frange%2Fr1-1-7" target="_blank" rel="noopener" aria-label="Död [1868-12-11] Samuel Petersson – öppnar källan i ny flik"><text x="557.652" y="51.66" font-size="6" textLength="35.065" lengthAdjust="spacingAndGlyphs"> [1868-12-11]</text></a>
+<text x="540.255" y="60.555" font-size="8" textLength="69.304" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Samuel Petersson</text>
+<text x="552.961" y="74.535" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0021812_00369#?xywh=3077%2C1341%2C1950%2C3160&amp;cv=368&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0021812%2Frange%2Fr2-4-25" target="_blank" rel="noopener" aria-label="Vigd [1822-06-22] – öppnar källan i ny flik"><text x="559.153" y="74.535" font-size="6" textLength="34.008" lengthAdjust="spacingAndGlyphs">[1822-06-22]</text></a>
+<text x="554.251" y="82.083" font-size="8" textLength="43.528" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Magdalena </text>
+<text x="534.717" y="90.243" font-size="8" textLength="80.384" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Andersdotter Hultner</text>
+<text x="534.379" y="97.41" font-size="6" textLength="80.988" lengthAdjust="spacingAndGlyphs" fill="#263238">Smedhem, Hults sn, Vedbo hd</text>
+<text x="555.318" y="104.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0021812_00099#?xywh=3140%2C499%2C1807%2C2927&amp;cv=98&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0021812%2Frange%2Fr2-2-41" target="_blank" rel="noopener" aria-label="Född [1804-02-18] Magdalena Andersdotter Hultner – öppnar källan i ny flik"><text x="557.652" y="104.91" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1804-02-18]</text></a>
+<text x="551.653" y="112.41" font-size="6" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#263238">→</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0008342_00027#?xywh=2908%2C-255%2C1506%2C2439&amp;cv=26&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0008342%2Frange%2Fr1-2-5" target="_blank" rel="noopener" aria-label="[em. amerika 1880] Magdalena Andersdotter Hultner – öppnar källan i ny flik"><text x="559.153" y="112.41" font-size="6" textLength="51.324" lengthAdjust="spacingAndGlyphs">[em. amerika 1880]</text></a>
+<text x="632.574" y="36.66" font-size="6" textLength="89.862" lengthAdjust="spacingAndGlyphs" fill="#263238">St Brunnby, Stenåsa sn, Möckl hd</text>
+<text x="657.957" y="44.16" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0027389_00211#?xywh=3345%2C1541%2C2186%2C3348&amp;cv=210&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027389%2Frange%2Fr2-2-23" target="_blank" rel="noopener" aria-label="Född [1796-07-28] Lars Nilsson – öppnar källan i ny flik"><text x="660.291" y="44.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1796-07-28]</text></a>
+<text x="656.955" y="51.66" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0075329_00052#?xywh=3408%2C381%2C2234%2C3422&amp;cv=51&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0075329%2Frange%2Fr1-1-7" target="_blank" rel="noopener" aria-label="Död [1854-05-05] Lars Nilsson – öppnar källan i ny flik"><text x="660.291" y="51.66" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1854-05-05]</text></a>
+<text x="653.557" y="60.555" font-size="8" textLength="47.968" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Lars Nilsson</text>
+<text x="655.6" y="74.535" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0027389_00307#?xywh=3458%2C2365%2C2271%2C3478&amp;cv=306&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027389%2Frange%2Fr2-3-11" target="_blank" rel="noopener" aria-label="Vigd [1820-11-30] – öppnar källan i ny flik"><text x="661.792" y="74.535" font-size="6" textLength="33.564" lengthAdjust="spacingAndGlyphs">[1820-11-30]</text></a>
+<text x="643.565" y="89.955" font-size="8" textLength="67.968" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Maria Pehrsdotter</text>
+<text x="632.574" y="97.41" font-size="6" textLength="89.862" lengthAdjust="spacingAndGlyphs" fill="#263238">St Brunnby, Stenåsa sn, Möckl hd</text>
+<text x="657.957" y="104.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0027389_00215#?xywh=429%2C-315%2C1977%2C1823&amp;cv=214&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027389%2Frange%2Fr2-2-25" target="_blank" rel="noopener" aria-label="Född [1799-01-06] Maria Pehrsdotter – öppnar källan i ny flik"><text x="660.291" y="104.91" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1799-01-06]</text></a>
+<text x="656.955" y="112.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0075329_00054#?xywh=3252%2C1118%2C2418%2C2231&amp;cv=53&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0075329%2Frange%2Fr1-1-9" target="_blank" rel="noopener" aria-label="Död [1858-06-17] Maria Pehrsdotter – öppnar källan i ny flik"><text x="660.291" y="112.41" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1858-06-17]</text></a>
+<text x="734.714" y="36.66" font-size="6" textLength="90.876" lengthAdjust="spacingAndGlyphs" fill="#263238">S Näsby, Sandby sn, Möckleby hd</text>
+<text x="760.596" y="44.16" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0028602_00213#?xywh=2838%2C-1300%2C3558%2C5450&amp;cv=212&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028602%2Frange%2Fr1-2-88" target="_blank" rel="noopener" aria-label="Född [1798-01-08] Jöns Andersson – öppnar källan i ny flik"><text x="762.93" y="44.16" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1798-01-08]</text></a>
+<text x="759.594" y="51.66" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0009002_00094#?xywh=151%2C-844%2C2586%2C3961&amp;cv=93&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0009002%2Frange%2Fr1-1-6" target="_blank" rel="noopener" aria-label="Död [1866-02-13] Jöns Andersson – öppnar källan i ny flik"><text x="762.93" y="51.66" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1866-02-13]</text></a>
+<text x="749.02" y="60.555" font-size="8" textLength="62.328" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Jöns Andersson</text>
+<text x="758.239" y="74.535" font-size="6" textLength="4.692" lengthAdjust="spacingAndGlyphs" font-family="Georgia, serif" fill="#263238">⚭</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0028602_00104#?xywh=3083%2C-589%2C2672%2C4092&amp;cv=103&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028602%2Frange%2Fr1-3-32" target="_blank" rel="noopener" aria-label="Vigd [1819-11-23] – öppnar källan i ny flik"><text x="764.431" y="74.535" font-size="6" textLength="33.564" lengthAdjust="spacingAndGlyphs">[1819-11-23]</text></a>
+<text x="750.427" y="89.955" font-size="8" textLength="59.512" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#263238">Lisa Jonsdotter</text>
+<text x="733.474" y="97.41" font-size="6" textLength="90.876" lengthAdjust="spacingAndGlyphs" fill="#263238">S Näsby, Sandby sn, Möckleby hd</text>
+<text x="760.596" y="104.91" font-size="6" textLength="2.334" lengthAdjust="spacingAndGlyphs" fill="#263238">*</text>
+<a href="https://sok.riksarkivet.se/bildvisning/C0028602_00212#?xywh=464%2C1343%2C2681%2C4106&amp;cv=211&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028602%2Frange%2Fr1-2-87" target="_blank" rel="noopener" aria-label="Född [1797-02-23] Lisa Jonsdotter – öppnar källan i ny flik"><text x="762.93" y="104.91" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1797-02-23]</text></a>
+<text x="759.594" y="112.41" font-size="6" textLength="3.336" lengthAdjust="spacingAndGlyphs" fill="#263238">†</text>
+<a href="https://sok.riksarkivet.se/bildvisning/A0009002_00099#?xywh=432%2C2346%2C2203%2C3374&amp;cv=98&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0009002%2Frange%2Fr1-1-9" target="_blank" rel="noopener" aria-label="Död [1869-07-16] Lisa Jonsdotter – öppnar källan i ny flik"><text x="762.93" y="112.41" font-size="6" textLength="35.509" lengthAdjust="spacingAndGlyphs"> [1869-07-16]</text></a>
+</svg>
+      </div>
+      <p class="tips">På en smal skärm kan du dra tavlan i sidled eller byta till listvyn.</p>
+    </section>
+    <div class="lista">
+      <section class="generation"><h2>Generation 1 · Huvudperson</h2><ul class="personkort">
+<li>
+<p class="namn"><strong>Sara Brita Kristina Olsson Johansson</strong></p>
+<p>Sandgårdsborg, Sandby socken, Möckleby härad, Öland</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/00008291_00046" target="_blank" rel="noopener" aria-label="Född [1923-06-15] Sara Brita Kristina Olsson Johansson – öppnar källan i ny flik">[1923-06-15]</a></p>
+<p>Död [2017-03-15]</p>
+</li>
+</ul></section>
+<section class="generation"><h2>Generation 2</h2><ul class="personkort">
+<li>
+<p>Dal (Nyadal), Nora socken, Ångermanland</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/A0017350_00256#?xywh=458%2C1627%2C1689%2C2736&amp;cv=255&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0017350%2Frange%2Fr1-1-32" target="_blank" rel="noopener" aria-label="Född [1892-09-12] Johannes Olsson – öppnar källan i ny flik">[1892-09-12]</a></p>
+<p>Död [1970-12-13]</p>
+<p class="namn"><strong>Johannes Olsson</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/00008276_00032" target="_blank" rel="noopener" aria-label="Vigd [1920-12-20] – öppnar källan i ny flik">[1920-12-20]</a></p>
+<p class="namn"><strong>Elsa Frida Emilia Engström</strong></p>
+<p>Gårdby, Gårdby socken, Möckleby härad, Öland</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/A0009827_00065" target="_blank" rel="noopener" aria-label="Född [1892-11-29] Elsa Frida Emilia Engström – öppnar källan i ny flik">[1892-11-29]</a></p>
+<p>Död [1967-02-12]</p>
+</li>
+</ul></section>
+<section class="generation"><h2>Generation 3</h2><ul class="personkort">
+<li>
+<p>Gruvriset, Boda socken, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0012240_00115#?xywh=623%2C2636%2C1494%2C2420&amp;cv=114&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012240%2Frange%2Fr1-1-29" target="_blank" rel="noopener" aria-label="Född [1848-05-17] Olof Olsson Glad – öppnar källan i ny flik">[1848-05-17]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/00102133_00004#?xywh=165%2C1380%2C1710%2C2770&amp;cv=3" target="_blank" rel="noopener" aria-label="Död [1924-01-13] Olof Olsson Glad – öppnar källan i ny flik">[1924-01-13]</a></p>
+<p class="namn"><strong>Olof Olsson Glad</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/A0016317_00018" target="_blank" rel="noopener" aria-label="Vigd [1873-04-26] – öppnar källan i ny flik">[1873-04-26]</a></p>
+<p class="namn"><strong>Brita Olsdotter Glad</strong></p>
+<p>Kärvsåsen, Boda socken, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0012240_00121#?xywh=3306%2C-407%2C1490%2C2414&amp;cv=120&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012240%2Frange%2Fr1-1-31" target="_blank" rel="noopener" aria-label="Född [1850-01-12] Brita Olsdotter Glad – öppnar källan i ny flik">[1850-01-12]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/00023905_00010" target="_blank" rel="noopener" aria-label="Död [1901-04-16] Brita Olsdotter Glad – öppnar källan i ny flik">[1901-04-16]</a></p>
+</li>
+<li>
+<p>Gårdby, Gårdby socken, Möckleby härad, Öland</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/A0009827_00007#?xywh=328%2C315%2C1221%2C1979&amp;cv=6&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0009827%2Frange%2Fr1-2-2" target="_blank" rel="noopener" aria-label="Född [1862-03-20] Johan Emil Engström – öppnar källan i ny flik">[1862-03-20]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0040740_00341" target="_blank" rel="noopener" aria-label="Död [1939-05-25] Johan Emil Engström – öppnar källan i ny flik">[1939-05-25]</a></p>
+<p class="namn"><strong>Johan Emil Engström</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/A0009008_00033" target="_blank" rel="noopener" aria-label="Vigd [1888-11-14] – öppnar källan i ny flik">[1888-11-14]</a></p>
+<p class="namn"><strong>Mathilda Christina Andersdotter</strong></p>
+<p>Södra Näsby, Sandby socken, Möckleby härad, Öland</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/A0009002_00012#?xywh=421%2C1599%2C1652%2C2676&amp;cv=11&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0009002%2Frange%2Fr1-2-5" target="_blank" rel="noopener" aria-label="Född [1865-07-14] Mathilda Christina Andersdotter – öppnar källan i ny flik">[1865-07-14]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0032621_00993" target="_blank" rel="noopener" aria-label="Död [1933-02-15] Mathilda Christina Andersdotter – öppnar källan i ny flik">[1933-02-15]</a></p>
+</li>
+</ul></section>
+<section class="generation"><h2>Generation 4</h2><ul class="personkort">
+<li>
+<p>Gruvriset, Boda socken, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0012239_00149#?xywh=2881%2C-875%2C2254%2C3651&amp;cv=148&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012239%2Frange%2Fr1-1-46" target="_blank" rel="noopener" aria-label="Född [1816-03-01] Högsmyr Olof Larsson – öppnar källan i ny flik">[1816-03-01]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/00198849_00090#?xywh=52%2C-359%2C2066%2C3347&amp;cv=89&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!00198849%2Frange%2Fr1-1-6" target="_blank" rel="noopener" aria-label="Död [1899-11-02] Högsmyr Olof Larsson – öppnar källan i ny flik">[1899-11-02]</a></p>
+<p class="namn"><strong>Högsmyr Olof Larsson</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/C0013676_00262#?xywh=3353%2C1205%2C2448%2C3966&amp;cv=261&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013676%2Frange%2Fr1-1-18" target="_blank" rel="noopener" aria-label="Vigd [1845-11-08] – öppnar källan i ny flik">[1845-11-08]</a></p>
+<p class="namn"><strong>Maggas Brita Carlsdotter Larsson</strong></p>
+<p>Bingsjön, Rättviks socken, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0013667_00192" target="_blank" rel="noopener" aria-label="Född [1821-12-26] Maggas Brita Carlsdotter Larsson – öppnar källan i ny flik">[1821-12-26]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/F0014302_00104" target="_blank" rel="noopener" aria-label="Död [1908-02-22] Maggas Brita Carlsdotter Larsson – öppnar källan i ny flik">[1908-02-22]</a></p>
+</li>
+<li>
+<p>Kärvsåsen, Boda socken, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0012239_00126#?xywh=423%2C1928%2C1899%2C3077&amp;cv=125&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012239%2Frange%2Fr1-1-39" target="_blank" rel="noopener" aria-label="Född [1808-11-07] Olof Olsson Glad – öppnar källan i ny flik">[1808-11-07]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0016319_00037#?xywh=147%2C-243%2C2109%2C3416&amp;cv=36&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0016319%2Frange%2Fr1-1-8" target="_blank" rel="noopener" aria-label="Död [1875-02-11] Olof Olsson Glad – öppnar källan i ny flik">[1875-02-11]</a></p>
+<p class="namn"><strong>Olof Olsson Glad</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/C0013677_00032#?xywh=547%2C2270%2C2024%2C3279&amp;cv=31&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013677%2Frange%2Fr1-1-7" target="_blank" rel="noopener" aria-label="Vigd [1847-04-18] – öppnar källan i ny flik">[1847-04-18]</a></p>
+<p class="namn"><strong>Lisbet Andersdotter</strong></p>
+<p>Kärvsåsen, Boda socken, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0012240_00025#?xywh=285%2C1361%2C2658%2C4305&amp;cv=24&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012240%2Frange%2Fr1-1-4" target="_blank" rel="noopener" aria-label="Född [1823-11-05] Lisbet Andersdotter – öppnar källan i ny flik">[1823-11-05]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0016319_00027#?xywh=93%2C497%2C2645%2C4285&amp;cv=26&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0016319%2Frange%2Fr1-1-6" target="_blank" rel="noopener" aria-label="Död [1873-04-18] Lisbet Andersdotter – öppnar källan i ny flik">[1873-04-18]</a></p>
+</li>
+<li>
+<p>Gårdby, Gårdby socken, Möckleby härad, Öland</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0027173_00043#?xywh=526%2C323%2C1816%2C2941&amp;cv=42&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027173%2Frange%2Fr1-2-28" target="_blank" rel="noopener" aria-label="Född [1815-05-05] Lars Engström – öppnar källan i ny flik">[1815-05-05]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/00008278_00006" target="_blank" rel="noopener" aria-label="Död [1895-10-13] Lars Engström – öppnar källan i ny flik">[1895-10-13]</a></p>
+<p class="namn"><strong>Lars Engström</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/A0009008_00042" target="_blank" rel="noopener" aria-label="Vigd [1861-12-04] – öppnar källan i ny flik">[1861-12-04]</a></p>
+<p class="namn"><strong>Carolina Wilhelmina Samuelsdotter</strong></p>
+<p>Bogård, Hults socken, Vedbo härad, Jönköpings län</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0021812_00180#?xywh=824%2C2482%2C2026%2C3282&amp;cv=179&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0021812%2Frange%2Fr2-2-74" target="_blank" rel="noopener" aria-label="Född [1837-01-17] Carolina Wilhelmina Samuelsdotter – öppnar källan i ny flik">[1837-01-17]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/00008278_00031" target="_blank" rel="noopener" aria-label="Död [1918-03-30] Carolina Wilhelmina Samuelsdotter – öppnar källan i ny flik">[1918-03-30]</a></p>
+</li>
+<li>
+<p>Stora Brunnby, Stenåsa sn, Möckleby härad, Öland</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0027389_00257#?xywh=685%2C-72%2C2689%2C4356&amp;cv=256&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027389%2Frange%2Fr2-2-52" target="_blank" rel="noopener" aria-label="Född [1828-01-11] Anders Peter Larsson – öppnar källan i ny flik">[1828-01-11]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0009002_00135" target="_blank" rel="noopener" aria-label="Död [1889-04-25] Anders Peter Larsson – öppnar källan i ny flik">[1889-04-25]</a></p>
+<p class="namn"><strong>Anders Peter Larsson</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/C0028604_00040#?xywh=248%2C2320%2C1756%2C2845&amp;cv=39&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028604%2Frange%2Fr2-3-5" target="_blank" rel="noopener" aria-label="Vigd [1854-01-13] – öppnar källan i ny flik">[1854-01-13]</a></p>
+<p class="namn"><strong>Johanna Sophia Jönsdotter</strong></p>
+<p>Södra Näsby, Sandby socken, Möckleby hd, Öland</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0028603_00031#?xywh=3225%2C2099%2C1897%2C3074&amp;cv=30&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028603%2Frange%2Fr1-2-14" target="_blank" rel="noopener" aria-label="Född [1835-05-13] Johanna Sophia Jönsdotter – öppnar källan i ny flik">[1835-05-13]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0009002_00137" target="_blank" rel="noopener" aria-label="Död [1890-01-10] Johanna Sophia Jönsdotter – öppnar källan i ny flik">[1890-01-10]</a></p>
+</li>
+</ul></section>
+<section class="generation"><h2>Generation 5</h2><ul class="personkort">
+<li>
+<p>Boda, Boda sn, Dalarna</p>
+<p>Född [1782]</p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/C0013692_00028#?xywh=3094%2C2003%2C2094%2C3393&amp;cv=27&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013692%2Frange%2Fr1-1-3" target="_blank" rel="noopener" aria-label="Död [1843-05-06] Jones Lars Larsson – öppnar källan i ny flik">[1843-05-06]</a></p>
+<p class="namn"><strong>Jones Lars Larsson</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/C0013674_00091#?xywh=275%2C-357%2C2408%2C3901&amp;cv=90&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013674%2Frange%2Fr1-1-35" target="_blank" rel="noopener" aria-label="Vigd [1809-04-03] – öppnar källan i ny flik">[1809-04-03]</a></p>
+<p class="namn"><strong>Kjerstin Andersdotter</strong></p>
+<p>Silverberget, Boda sn, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0012239_00071#?xywh=3064%2C2914%2C1364%2C2209&amp;cv=70&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0012239%2Frange%2Fr1-1-21" target="_blank" rel="noopener" aria-label="Född [1791-05-23] Kjerstin Andersdotter – öppnar källan i ny flik">[1791-05-23]</a></p>
+<p>Död [1817-10-14]</p>
+</li>
+<li>
+<p>Gärdebyn, Rättviks sn, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0013666_00159#?xywh=423%2C1259%2C2226%2C3607&amp;cv=158&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013666%2Frange%2Fr1-1-22" target="_blank" rel="noopener" aria-label="Född [1796-10-30] Maggas Carl Carlsson – öppnar källan i ny flik">[1796-10-30]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/C0013690_00181#?xywh=376%2C2180%2C2645%2C4285&amp;cv=180&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013690%2Frange%2Fr2-1-19" target="_blank" rel="noopener" aria-label="Död [1838-08-11] Maggas Carl Carlsson – öppnar källan i ny flik">[1838-08-11]</a></p>
+<p class="namn"><strong>Maggas Carl Carlsson</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/C0013675_00091#?xywh=3017%2C30%2C1540%2C2495&amp;cv=90&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0013675%2Frange%2Fr1-1-9" target="_blank" rel="noopener" aria-label="Vigd [1821-04-01] – öppnar källan i ny flik">[1821-04-01]</a></p>
+<p class="namn"><strong>Anna Ersdotter</strong></p>
+<p>Bingsjön, Rättviks sn, Dalarna</p>
+<p>Född [1790-10-08]</p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0012287_00068#?xywh=359%2C1022%2C1535%2C2487&amp;cv=67&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0012287%2Frange%2Fr1-1-14" target="_blank" rel="noopener" aria-label="Död [1863-07-16] Anna Ersdotter – öppnar källan i ny flik">[1863-07-16]</a></p>
+</li>
+<li>
+<p>Kärvsåsen, Boda sn, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0012239_00057" target="_blank" rel="noopener" aria-label="Född [1787-11-19] Olof Olsson Sohling – öppnar källan i ny flik">[1787-11-19]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0012287_00017" target="_blank" rel="noopener" aria-label="Död [1853-12-13] Olof Olsson Sohling – öppnar källan i ny flik">[1853-12-13]</a></p>
+<p class="namn"><strong>Olof Olsson Sohling</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/C0013674_00080" target="_blank" rel="noopener" aria-label="Vigd [1806-10-05] – öppnar källan i ny flik">[1806-10-05]</a></p>
+<p class="namn"><strong>Brita Olsdotter</strong></p>
+<p>Änderåsen, Boda sn, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0012239_00022" target="_blank" rel="noopener" aria-label="Född [1776-07-06] Brita Olsdotter – öppnar källan i ny flik">[1776-07-06]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0012287_00012" target="_blank" rel="noopener" aria-label="Död [1852-08-12] Brita Olsdotter – öppnar källan i ny flik">[1852-08-12]</a></p>
+</li>
+<li>
+<p>Kärvsåsen, Boda sn, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0012239_00028" target="_blank" rel="noopener" aria-label="Född [1778-05-01] Nygårds Anders Ersson – öppnar källan i ny flik">[1778-05-01]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0012287_00016" target="_blank" rel="noopener" aria-label="Död [1853-10-18] Nygårds Anders Ersson – öppnar källan i ny flik">[1853-10-18]</a></p>
+<p class="namn"><strong>Nygårds Anders Ersson</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/C0013674_00088" target="_blank" rel="noopener" aria-label="Vigd [1808-07-03] – öppnar källan i ny flik">[1808-07-03]</a></p>
+<p class="namn"><strong>Anna Hansdotter</strong></p>
+<p>Osmundsberg, Boda sn, Dalarna</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0012239_00046" target="_blank" rel="noopener" aria-label="Född [1784-03-10] Anna Hansdotter – öppnar källan i ny flik">[1784-03-10]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0012287_00011" target="_blank" rel="noopener" aria-label="Död [1852-04-24] Anna Hansdotter – öppnar källan i ny flik">[1852-04-24]</a></p>
+</li>
+<li>
+<p>Gårdby, Möckleby hd, Öland</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0027172_00161#?xywh=546%2C-1693%2C2648%2C4290&amp;cv=160&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027172%2Frange%2Fr1-2-69" target="_blank" rel="noopener" aria-label="Född [1781-11-16] Olof Larsson – öppnar källan i ny flik">[1781-11-16]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/C0027173_00114#?xywh=3392%2C-1041%2C2157%2C3495&amp;cv=113&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027173%2Frange%2Fr1-1-8" target="_blank" rel="noopener" aria-label="Död [1818-11-27] Olof Larsson – öppnar källan i ny flik">[1818-11-27]</a></p>
+<p class="namn"><strong>Olof Larsson</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/C0028350_00247#?xywh=626%2C-695%2C2476%2C4011&amp;cv=246&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028350%2Frange%2Fr1-4-6" target="_blank" rel="noopener" aria-label="Vigd [1808-12-18] – öppnar källan i ny flik">[1808-12-18]</a></p>
+<p class="namn"><strong>Elin Olsdotter</strong></p>
+<p>N Möckleby, Möckleby hd, Öland</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0028349_00207#?xywh=657%2C-261%2C1663%2C2694&amp;cv=206&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028349%2Frange%2Fr1-2-32" target="_blank" rel="noopener" aria-label="Född [1785-08-14] Elin Olsdotter – öppnar källan i ny flik">[1785-08-14]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0010578_00153#?xywh=765%2C1585%2C1638%2C2654&amp;cv=152&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0010578%2Frange%2Fr1-1-2" target="_blank" rel="noopener" aria-label="Död [1862-08-14] Elin Olsdotter – öppnar källan i ny flik">[1862-08-14]</a></p>
+</li>
+<li>
+<p>Skeppsås, Hults sn, Vedbo hd</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0021812_00087#?xywh=749%2C1472%2C1951%2C1800&amp;cv=86&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0021812%2Frange%2Fr2-2-34" target="_blank" rel="noopener" aria-label="Född [1797-04-17] Samuel Petersson – öppnar källan i ny flik">[1797-04-17]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0008343_00065#?xywh=766%2C149%2C1311%2C2102&amp;cv=64&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0008343%2Frange%2Fr1-1-7" target="_blank" rel="noopener" aria-label="Död [1868-12-11] Samuel Petersson – öppnar källan i ny flik">[1868-12-11]</a></p>
+<p class="namn"><strong>Samuel Petersson</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/C0021812_00369#?xywh=3077%2C1341%2C1950%2C3160&amp;cv=368&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0021812%2Frange%2Fr2-4-25" target="_blank" rel="noopener" aria-label="Vigd [1822-06-22] – öppnar källan i ny flik">[1822-06-22]</a></p>
+<p class="namn"><strong>Magdalena Andersdotter Hultner</strong></p>
+<p>Smedhem, Hults sn, Vedbo hd</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0021812_00099#?xywh=3140%2C499%2C1807%2C2927&amp;cv=98&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0021812%2Frange%2Fr2-2-41" target="_blank" rel="noopener" aria-label="Född [1804-02-18] Magdalena Andersdotter Hultner – öppnar källan i ny flik">[1804-02-18]</a></p>
+<p>→ <a href="https://sok.riksarkivet.se/bildvisning/A0008342_00027#?xywh=2908%2C-255%2C1506%2C2439&amp;cv=26&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0008342%2Frange%2Fr1-2-5" target="_blank" rel="noopener" aria-label="[em. amerika 1880] Magdalena Andersdotter Hultner – öppnar källan i ny flik">[em. amerika 1880]</a></p>
+</li>
+<li>
+<p>St Brunnby, Stenåsa sn, Möckl hd</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0027389_00211#?xywh=3345%2C1541%2C2186%2C3348&amp;cv=210&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027389%2Frange%2Fr2-2-23" target="_blank" rel="noopener" aria-label="Född [1796-07-28] Lars Nilsson – öppnar källan i ny flik">[1796-07-28]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/C0075329_00052#?xywh=3408%2C381%2C2234%2C3422&amp;cv=51&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0075329%2Frange%2Fr1-1-7" target="_blank" rel="noopener" aria-label="Död [1854-05-05] Lars Nilsson – öppnar källan i ny flik">[1854-05-05]</a></p>
+<p class="namn"><strong>Lars Nilsson</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/C0027389_00307#?xywh=3458%2C2365%2C2271%2C3478&amp;cv=306&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027389%2Frange%2Fr2-3-11" target="_blank" rel="noopener" aria-label="Vigd [1820-11-30] – öppnar källan i ny flik">[1820-11-30]</a></p>
+<p class="namn"><strong>Maria Pehrsdotter</strong></p>
+<p>St Brunnby, Stenåsa sn, Möckl hd</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0027389_00215#?xywh=429%2C-315%2C1977%2C1823&amp;cv=214&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0027389%2Frange%2Fr2-2-25" target="_blank" rel="noopener" aria-label="Född [1799-01-06] Maria Pehrsdotter – öppnar källan i ny flik">[1799-01-06]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/C0075329_00054#?xywh=3252%2C1118%2C2418%2C2231&amp;cv=53&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0075329%2Frange%2Fr1-1-9" target="_blank" rel="noopener" aria-label="Död [1858-06-17] Maria Pehrsdotter – öppnar källan i ny flik">[1858-06-17]</a></p>
+</li>
+<li>
+<p>S Näsby, Sandby sn, Möckleby hd</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0028602_00213#?xywh=2838%2C-1300%2C3558%2C5450&amp;cv=212&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028602%2Frange%2Fr1-2-88" target="_blank" rel="noopener" aria-label="Född [1798-01-08] Jöns Andersson – öppnar källan i ny flik">[1798-01-08]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0009002_00094#?xywh=151%2C-844%2C2586%2C3961&amp;cv=93&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0009002%2Frange%2Fr1-1-6" target="_blank" rel="noopener" aria-label="Död [1866-02-13] Jöns Andersson – öppnar källan i ny flik">[1866-02-13]</a></p>
+<p class="namn"><strong>Jöns Andersson</strong></p>
+<p class="vigsel">Vigd <a href="https://sok.riksarkivet.se/bildvisning/C0028602_00104#?xywh=3083%2C-589%2C2672%2C4092&amp;cv=103&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028602%2Frange%2Fr1-3-32" target="_blank" rel="noopener" aria-label="Vigd [1819-11-23] – öppnar källan i ny flik">[1819-11-23]</a></p>
+<p class="namn"><strong>Lisa Jonsdotter</strong></p>
+<p>S Näsby, Sandby sn, Möckleby hd</p>
+<p>Född <a href="https://sok.riksarkivet.se/bildvisning/C0028602_00212#?xywh=464%2C1343%2C2681%2C4106&amp;cv=211&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!C0028602%2Frange%2Fr1-2-87" target="_blank" rel="noopener" aria-label="Född [1797-02-23] Lisa Jonsdotter – öppnar källan i ny flik">[1797-02-23]</a></p>
+<p>Död <a href="https://sok.riksarkivet.se/bildvisning/A0009002_00099#?xywh=432%2C2346%2C2203%2C3374&amp;cv=98&amp;rid=https%3A%2F%2Flbiiif.riksarkivet.se%2Farkis!A0009002%2Frange%2Fr1-1-9" target="_blank" rel="noopener" aria-label="Död [1869-07-16] Lisa Jonsdotter – öppnar källan i ny flik">[1869-07-16]</a></p>
+</li>
+</ul></section>
+    </div>
+  </div>
+  <p class="legend">* född · ⚭ vigd · † död</p>
+</main>
+<script>
+  if (window.matchMedia("(max-width: 900px)").matches) {
+    document.getElementById("lista-val").checked = true;
+  }
+</script>
+</body>
+</html>
